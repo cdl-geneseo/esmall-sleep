@@ -1,2 +1,2 @@
 # sleep
-Elisabeth Small StoryMapJS for Sleep
+Elisabeth Small StoryMapJS tour of "Don't Sleep."
