@@ -26,9 +26,9 @@
             {
                 "date": "",
                 "location": {
-                    "lat": 57.70414723434193,
+                    "lat": 67.06743335108298,
                     "line": true,
-                    "lon": -100.546875,
+                    "lon": -56.25,
                     "zoom": 4
                 },
                 "media": {
@@ -44,9 +44,9 @@
             {
                 "date": "",
                 "location": {
-                    "lat": 8.059229627200192,
+                    "lat": 79.17133464081945,
                     "line": true,
-                    "lon": -65.390625,
+                    "lon": -158.203125,
                     "zoom": 4
                 },
                 "media": {
@@ -62,9 +62,9 @@
             {
                 "date": "",
                 "location": {
-                    "lat": 59.712097173322924,
+                    "lat": 5.61598581915534,
                     "line": true,
-                    "lon": -139.21874999999997,
+                    "lon": -115.31249999999999,
                     "zoom": 4
                 },
                 "media": {
@@ -75,6 +75,24 @@
                 "text": {
                     "headline": "Third slide",
                     "text": "The third slide zooms to yet another location. Text here will describe what's noteworthy about the new location."
+                }
+            },
+            {
+                "date": "",
+                "location": {
+                    "lat": -28.92163128242129,
+                    "line": true,
+                    "lon": -49.21875,
+                    "zoom": 4
+                },
+                "media": {
+                    "caption": "",
+                    "credit": "",
+                    "url": ""
+                },
+                "text": {
+                    "headline": "Fourth slide",
+                    "text": "The fourth slide zooms to yet another location. Text here will describe what's noteworthy about the new location."
                 }
             }
         ],
