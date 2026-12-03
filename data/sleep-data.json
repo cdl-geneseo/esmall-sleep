@@ -19,7 +19,7 @@
                 },
                 "text": {
                     "headline": "Fight",
-                    "text": "<p style='color: #ffffff;'><em>WELL DONE! YOU HAVE CHOSEN TO FIGHT!</em></p><p style='color: #ffffff;'>When the brain detects a threat or perceives danger, the body will be signaled to immobilize and confront the situation.</p><p style='color: #ffffff;'>Fighting gives you a chance to neutralize the threat or give yourself extra time to get away.</p>"
+                    "text": "<p><span style='color: #ffffff;'><em>WELL DONE! YOU HAVE CHOSEN TO FIGHT!</em></span></p><p><span style='color: #ffffff;'>When the brain detects a threat or perceives danger, the body will be signaled to immobilize and confront the situation.</span></p><p><span style='color: #ffffff;'>Fighting gives you a chance to neutralize the threat or give yourself extra time to get away.</span></p>"
                 },
                 "type": "overview"
             },
