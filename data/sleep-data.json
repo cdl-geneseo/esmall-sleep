@@ -14,12 +14,12 @@
                 },
                 "media": {
                     "caption": "",
-                    "credit": "",
-                    "url": ""
+                    "credit": "Elisabeth Small, Don Hertzfeldt",
+                    "url": "https://on.soundcloud.com/cQxmqso4WGIqRhwz6p"
                 },
                 "text": {
-                    "headline": "Title slide",
-                    "text": "<span style='color: #ffffff;'>This will be the title slide. It will show a zoomed-out version of your image to the left. We can swap in any image we like for the one behind this text. We can also add an image above the text, but that might looked cluttered. A good example to follow is the <a href='https://storymap.knightlab.com/gigapixel/'>one on the StoryMapJS webite.</a></span>"
+                    "headline": "Fight",
+                    "text": "<p style='color: #ffffff;'><em>WELL DONE! YOU HAVE CHOSEN TO FIGHT!</em></p><p style='color: #ffffff;'>When the brain detects a threat or perceives danger, the body will be signaled to immobilize and confront the situation.</p><p style='color: #ffffff;'>Fighting gives you a chance to neutralize the threat or give yourself extra time to get away.</p>"
                 },
                 "type": "overview"
             },
@@ -32,13 +32,13 @@
                     "zoom": 4
                 },
                 "media": {
-                    "caption": "Caption goes here",
-                    "credit": "Attribution goes here",
-                    "url": "https://cdl-geneseo.github.io/esmall-sleep/images/sleep.jpg"
+                    "caption": "",
+                    "credit": "Elisabeth Small and Don Hertzfeldt",
+                    "url": "https://on.soundcloud.com/Ag3kUlcynaO6f85GXZ"
                 },
                 "text": {
-                    "headline": "First slide",
-                    "text": "This is the first slide. When it loads, the image at left zooms in to a specified location. The text here will describe what's noteworthy about the location we've zoomed to. Each slide can contain a different image above the text, or no image at all."
+                    "headline": "I NEED MY SPACE!",
+                    "text": "Your blood is flooding with adrenaline and noradrenaline. Your muscles are tense, and your heart rate feels like it’s shattering your rib cage, preparing yourself for action."
                 }
             },
             {
@@ -51,12 +51,12 @@
                 },
                 "media": {
                     "caption": "",
-                    "credit": "",
-                    "url": ""
+                    "credit": "Elisabeth Small",
+                    "url": "https://on.soundcloud.com/hWifPU5VaJ0pLPAXyt"
                 },
                 "text": {
-                    "headline": "Second slide",
-                    "text": "When the second slide loads, we move to a new location. The text here will describe what's noteworthy about the new location."
+                    "headline": "How will you go about it? Figure out the best process.",
+                    "text": "You hit back, causing him to stumble. With that instant, you turn and run as fast as you can out of the bathroom and into the public."
                 }
             },
             {
@@ -69,12 +69,12 @@
                 },
                 "media": {
                     "caption": "",
-                    "credit": "",
-                    "url": ""
+                    "credit": "Elisabeth Small and Don Hertzfeldt",
+                    "url": "https://on.soundcloud.com/NMcUpqJvRpwBkYYjYj"
                 },
                 "text": {
-                    "headline": "Third slide",
-                    "text": "The third slide zooms to yet another location. Text here will describe what's noteworthy about the new location."
+                    "headline": "MAKE NO MISTAKE, SPEAK VERY LOUD",
+                    "text": "You scream “FIRE!” instead of “HELP!”, because that’s the only way to get anyone’s attention in case of any emergency."
                 }
             },
             {
@@ -90,13 +90,13 @@
                     "url": ""
                 },
                 "text": {
-                    "headline": "Fourth slide",
-                    "text": "The fourth slide zooms to yet another location. Text here will describe what's noteworthy about the new location."
+                    "headline": "I STILL DON’T KNOW what they were thinking.",
+                    "text": "<p>It wasn’t until the police at the courthouse detained him that I found out he was going to kidnap me. I only felt the risk of rape of murder.</p><p>Somehow kidnapping seemed so much worse.</p>"
                 }
             }
         ],
         "zoomify": {
-            "attribution": "Beth Small",
+            "attribution": "Elisabeth Small",
             "height": 5181,
             "path": "https://cdl-geneseo.github.io/esmall-tiles-four/",
             "width": 3524        }
